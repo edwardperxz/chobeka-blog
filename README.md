@@ -13,7 +13,7 @@ ChobekaBlog es un proyecto de blog panameño para compartir memes, desarrollado 
 1. **Clona el repositorio**
 
    ```sh
-   git clone <URL-del-repo>
+   git clone https://github.com/edwardperxz/chobeka-blog.git
    cd chobeka-blog
    ```
 
